@@ -71,9 +71,10 @@ input:disabled,select:disabled{opacity:.45;cursor:not-allowed}
 .r2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .empty{text-align:center;color:var(--mut);padding:30px}
 .foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.apk{display:flex;gap:10px;align-items:flex-start;margin:0 0 12px;padding:10px 12px;border:1px solid var(--ln);border-left:4px solid var(--ac);border-radius:10px;background:var(--sf);font-size:13px;line-height:1.45}.apk p{margin:0;flex:1;min-width:0}.apk a{color:var(--ac);font-weight:700}.apk small{display:block;color:var(--mut);margin-top:3px}.apk button{border:0;background:none;color:var(--mut);font-size:18px;line-height:1;min-width:32px;min-height:32px;cursor:pointer}
 </style></head><body>
 <header><h1>Pachnę</h1><button class="btn" onclick="openSettings()" aria-label="Ustawienia">⚙</button></header>
-<nav id="nav"></nav><main id="main"></main>
+<div id="apk"></div><nav id="nav"></nav><main id="main"></main>
 <button class="fab" onclick="edit()" aria-label="Dodaj zapach">+</button>
 <dialog id="dlg"></dialog>
 <script>
@@ -97,7 +98,14 @@ function setTheme(n){document.documentElement.dataset.theme=n;try{localStorage.s
 function toggleTheme(){const r=document.documentElement,n=r.dataset.theme==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('perf_theme',n)}catch(e){}}
 function nav(){const t=[['rank','Ranking'],['log','Dziennik'],['duel','Pojedynki'],['stats','Statystyki'],...(SET.sug?[['sug','Sugestie']]:[])];
 $('nav').innerHTML=t.map(a=>`<button class="${view===a[0]?'on':''}" onclick="view='${a[0]}';render()">${a[1]}</button>`).join('')}
-const APP_VER='1.2',APP_DATE='08.12.2026';
+const APP_VER='1.3',APP_DATE='22.12.2026';
+// Pasek z aplikacją na Androida. Zamknięcie zapamiętane dla danej wersji APK, nowa wersja pokaże go ponownie.
+const APK_VER='1.0',APK_DATE='21.12.2026',APK_URL='https://github.com/dev-jq/pachne/releases/latest';
+function apkBar(){const el=document.getElementById('apk');let off='';try{off=localStorage.getItem('pachne_apk_bar')||''}catch(e){}
+// Wejście z aplikacji (przycisk „Sprawdź wersję”) pokazuje pasek także po wcześniejszym zamknięciu.
+if(off===APK_VER&&location.hash!=='#android'){el.innerHTML='';return}
+el.innerHTML='<div class="apk" role="region" aria-label="Pachnę na Androida"><p>📱 <b>Pachnę na Androida</b> – wersja '+APK_VER+' z '+APK_DATE+'. <a href="'+APK_URL+'" target="_blank" rel="noopener">Pobierz APK</a><small>Telefon zapyta o zgodę na instalację spoza Sklepu Play. Dane przeniesiesz kopią: ⚙ Ustawienia → Kopia zapasowa, a potem wczytaj plik w aplikacji.</small></p><button onclick="hideApk()" aria-label="Zamknij">✕</button></div>'}
+function hideApk(){if(location.hash==='#android')history.replaceState(null,'',location.pathname+location.search);try{localStorage.setItem('pachne_apk_bar',APK_VER)}catch(e){}apkBar()}
 const HAD=['own','tested','again','decant','no'];
 function missing(x){const m=[],had=HAD.includes(x.status);
 if(!x.conc&&x.type!=='insp'&&x.type!=='clone')m.push('stężenie');
@@ -416,5 +424,5 @@ function fitChips(){[['f',more.f]].forEach(([k,o])=>{const el=$('c'+k),b=$('m'+k
 function render(){if(view==='sug'&&!SET.sug)view='rank';nav();$('main').innerHTML=(view==='rank'?rank():view==='log'?wearLog():view==='duel'?duelsView():view==='stats'?stats():view==='set'?settingsView():(SET.sug?sug():rank()))+(view==='set'?backupBox():'');
 fitChips();
 }
-render();
+render();apkBar();addEventListener('hashchange',apkBar);
 </script></body></html>
