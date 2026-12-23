@@ -5,7 +5,7 @@ cost per ml, occasions and a "to test" list.
 
 ## Status
 - Web prototype: single-file HTML app (`index.html`), no build step.
-- Planned: native Android app (Kotlin, Jetpack Compose, Room, offline-first).
+- Native Android app: signed APK in Releases (source in a private repo).
 
 ## Features
 - Fragrance list with rating, brand, type (original / inspired) and source

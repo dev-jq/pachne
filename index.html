@@ -3,24 +3,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pachnę – kolekcja perfum</title>
 <meta name="description" content="Pachnę – prywatna kolekcja perfum: ranking, oceny, koszt za ml, dziennik noszenia i podpowiedzi zapachów. Dane zostają w Twojej przeglądarce.">
-<meta name="theme-color" content="#0e171d">
+<meta name="theme-color" content="#0d2033">
 <meta property="og:title" content="Pachnę – kolekcja perfum">
 <meta property="og:description" content="Ranking, oceny, koszt za ml, dziennik noszenia i podpowiedzi zapachów. Dane zostają w Twojej przeglądarce.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
 <style>
-:root{--bg:#eef3f5;--sf:#fff;--ink:#12202a;--mut:#5d7080;--ln:#d5e0e6;--ac:#0e7c7b;--acs:#d6f0ee;--gd:#b9801a;--gds:#fbefd2;--rd:#b4413a;
+:root{--bg:#f2f6f8;--sf:#fff;--ink:#142632;--mut:#52646e;--ln:#d7e1e5;--ac:#0f797b;--on:#fff;--acs:#d3eeec;--gd:#8b601a;--gds:#f8efdc;--rd:#b42318;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-:root[data-theme="dark"]{--bg:#0e171d;--sf:#16232b;--ink:#e8f0f3;--mut:#8fa5b3;--ln:#273944;--ac:#38c0bd;--acs:#12393a;--gd:#e2a940;--gds:#3a2e12;--rd:#e8776f;color-scheme:dark}
+:root[data-theme="dark"]{--bg:#0d2033;--sf:#172a3b;--ink:#eaf2f6;--mut:#a6b7c7;--ln:#263c4d;--ac:#47d0cb;--on:#0d2033;--acs:#1c4650;--gd:#d4aa56;--gds:#33301f;--rd:#ffb4ab;color-scheme:dark}
 *{box-sizing:border-box}html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:0 auto;padding:0 12px 150px}
 h1,h2,.num{font-family:system-ui,sans-serif}
-header{padding:16px 2px 8px;display:flex;justify-content:space-between;align-items:center}
-h1{font-size:26px;margin:0;font-weight:800;letter-spacing:-.02em}
+header{padding:16px 2px 12px;display:flex;gap:10px;align-items:center}header img{width:46px;height:46px;border-radius:12px;flex:0 0 auto;box-shadow:0 0 0 1px var(--ln)}header>div{flex:1;min-width:0}header p{margin:0;font-size:13px;color:var(--mut)}header .btn{min-height:44px;display:flex;align-items:center;gap:6px;font-size:14px}header .btn svg{width:22px;height:22px;fill:currentColor}#andBtn[hidden]{display:none}
+h1{font-size:25px;line-height:1.15;margin:0;font-weight:700;letter-spacing:-.01em}
 h2{font-size:17px;margin:20px 0 8px}
 .hist>summary{cursor:pointer;font-size:17px;font-weight:700;margin:20px 0 8px;list-style:none}.hist>summary::-webkit-details-marker{display:none}.hist>summary::before{content:'▸ ';color:var(--ac)}.hist[open]>summary::before{content:'▾ '}
 nav{display:flex;gap:6px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5;overflow-x:auto}
 nav button{flex:1;padding:10px;border:1px solid var(--ln);background:var(--sf);color:var(--ink);border-radius:10px;font:600 14px inherit;cursor:pointer}
-nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.fab[hidden]{display:none}nav button.on{background:var(--acs);color:var(--ac);border-color:var(--ac)}
 button,input,select,textarea{font:inherit;color:inherit}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
 .chips.cl{max-height:68px;overflow:hidden}
@@ -48,7 +49,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .pj.dr{--p1:light-dark(#fde3b3,#f6dca8);--p2:light-dark(#f9c870,#eeb95c);--p3:light-dark(#f0a22e,#e3993a);--p4:light-dark(#d4790f,#c27a22);--p5:light-dark(#9c4f06,#8a4a12)}
 .pj{--p1:light-dark(#d9ccff,#c4b8ff);--p2:light-dark(#b9a3fb,#a592ff);--p3:light-dark(#9677f2,#8a74e8);--p4:light-dark(#7248e0,#6a56c2);--p5:light-dark(#4c1fb5,#4b3f9f)}.pjg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin-bottom:12px}.pjt{border:1px solid var(--ln);border-top:5px solid;border-radius:8px;padding:6px 2px;text-align:center}.pjt b{display:block;font:800 20px system-ui,sans-serif}.pjt span{display:block;font-size:10px;line-height:1.2;color:var(--mut);min-height:24px}.pjt small{display:block;font-size:9.5px;color:var(--mut);margin-top:3px;opacity:.85;white-space:nowrap}.pjr{margin:10px 0}.pjn{display:flex;justify-content:space-between;gap:10px;font-size:13px;margin-bottom:4px}.pjn span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pjn em{font-style:normal;color:var(--mut);font-weight:600}.pjb{display:flex;gap:3px}.pjb i{flex:1;height:10px;border-radius:3px;background:var(--ln)}
 .t[class*="st-"]{background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c);font-weight:600}
-.fab{position:fixed;right:max(16px,calc(50% - 344px));bottom:calc(70px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;background:var(--ac);color:#fff;border:0;font-size:30px;box-shadow:0 4px 14px #0004;cursor:pointer}
+.fab{position:fixed;right:max(16px,calc(50% - 344px));bottom:calc(70px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:16px;background:var(--ac);color:var(--on);border:0;font-size:30px;box-shadow:0 4px 14px #0004;cursor:pointer}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .kpi{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:12px}
 .kpi b{display:block;font:800 24px system-ui}.kpi span{font-size:12px;color:var(--mut)}
@@ -62,7 +63,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .sg{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:12px;margin-bottom:8px}
 .sg p{margin:4px 0 8px;color:var(--mut);font-size:13px}
 .btn{padding:8px 14px;border-radius:10px;border:1px solid var(--ln);background:var(--sf);cursor:pointer;font-weight:600}
-.btn.p{background:var(--ac);color:#fff;border-color:var(--ac)}.btn.d{color:var(--rd)}
+.btn.p{background:var(--ac);color:var(--on);border-color:var(--ac)}.btn.d{color:var(--rd)}
 dialog{border:0;border-radius:16px;padding:16px;width:min(94vw,520px);background:var(--sf);color:var(--ink);max-height:92vh}
 dialog::backdrop{background:#0008}
 label{display:block;font-size:12px;color:var(--mut);margin:10px 0 3px}
@@ -71,12 +72,25 @@ input:disabled,select:disabled{opacity:.45;cursor:not-allowed}
 .r2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .empty{text-align:center;color:var(--mut);padding:30px}
 .foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
-.apk{display:flex;gap:10px;align-items:flex-start;margin:0 0 12px;padding:10px 12px;border:1px solid var(--ln);border-left:4px solid var(--ac);border-radius:10px;background:var(--sf);font-size:13px;line-height:1.45}.apk p{margin:0;flex:1;min-width:0}.apk a{color:var(--ac);font-weight:700}.apk small{display:block;color:var(--mut);margin-top:3px}.apk button{border:0;background:none;color:var(--mut);font-size:18px;line-height:1;min-width:32px;min-height:32px;cursor:pointer}
+/* Karta aplikacji: granat i złoto znaku w obu motywach */
+.and{position:relative;margin:0 0 14px;padding:18px 16px 16px;border-radius:18px;background:#0d2033;border:1px solid #263c4d;color:#eaf2f6}
+.and h2{font-size:22px;line-height:1.2;margin:0 44px 6px 0;color:#fff}.and .lead{margin:0 0 14px;color:#c3d0db}
+.and .x{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:none;color:#a6b7c7;font-size:20px;cursor:pointer}
+.and ul{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:10px}.and li{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#c3d0db}.and li b{color:#fff}.and li svg{flex:0 0 22px;height:22px;fill:#d4aa56}
+.shots{display:flex;gap:10px;margin:0 -16px 16px;padding:0 16px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}.shots::-webkit-scrollbar{display:none}
+.shots button{flex:0 0 auto;width:150px;padding:0;border:0;background:none;color:#a6b7c7;font-size:12px;cursor:pointer;scroll-snap-align:center}.shots img{display:block;width:100%;height:auto;border-radius:14px;border:2px solid #344858;margin-bottom:6px}
+@media(min-width:620px){.shots{justify-content:center}.shots button{width:190px}}
+.get{display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:8px 14px;border-radius:14px;background:#47d0cb;color:#0d2033;font-weight:700;font-size:17px;text-decoration:none}.get svg{width:24px;height:24px;fill:currentColor}
+.and .meta{margin:8px 0 0;text-align:center;font-size:13px;color:#a6b7c7}
+.and details{margin-top:12px;border-top:1px solid #263c4d;font-size:14px;color:#c3d0db}.and summary{padding:12px 0;min-height:44px;cursor:pointer;font-weight:600;color:#47d0cb}.and ol{margin:0;padding-left:20px;display:grid;gap:8px}.and .stay{display:block;width:100%;min-height:44px;border:0;background:none;color:#a6b7c7;font-size:14px;text-decoration:underline;cursor:pointer}
+.and :focus-visible{outline:2px solid #d4aa56;outline-offset:2px}
+#shot{width:auto;max-width:94vw;padding:0;background:none;overflow:visible}#shot img{display:block;max-width:94vw;max-height:88vh;border-radius:18px}
 </style></head><body>
-<header><h1>Pachnę</h1><button class="btn" onclick="openSettings()" aria-label="Ustawienia">⚙</button></header>
+<header><img src="favicon.svg" alt="" width="46" height="46"><div><h1>Pachnę</h1><p>Kolekcja zapachów</p></div><button class="btn" id="andBtn" onclick="showApk()" hidden>Android</button><button class="btn" onclick="openSettings()" aria-label="Ustawienia"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M421-80q-14 0-25-9t-13-23l-15-94q-19-7-40-19t-37-25l-86 40q-14 6-28 1.5T155-226L97-330q-8-13-4.5-27t15.5-23l80-59q-2-9-2.5-20.5T185-480q0-9 .5-20.5T188-521l-80-59q-12-9-15.5-23t4.5-27l58-104q8-13 22-17.5t28 1.5l86 40q16-13 37-25t40-18l15-95q2-14 13-23t25-9h118q14 0 25 9t13 23l15 94q19 7 40.5 18.5T669-710l86-40q14-6 27.5-1.5T804-734l59 104q8 13 4.5 27.5T852-580l-80 57q2 10 2.5 21.5t.5 21.5q0 10-.5 21t-2.5 21l80 58q12 8 15.5 22.5T863-330l-58 104q-8 13-22 17.5t-28-1.5l-86-40q-16 13-36.5 25.5T592-206l-15 94q-2 14-13 23t-25 9H421Zm15-60h88l14-112q33-8 62.5-25t53.5-41l106 46 40-72-94-69q4-17 6.5-33.5T715-480q0-17-2-33.5t-7-33.5l94-69-40-72-106 46q-23-26-52-43.5T538-708l-14-112h-88l-14 112q-34 7-63.5 24T306-642l-106-46-40 72 94 69q-4 17-6.5 33.5T245-480q0 17 2.5 33.5T254-413l-94 69 40 72 106-46q24 24 53.5 41t62.5 25l14 112Zm44-210q54 0 92-38t38-92q0-54-38-92t-92-38q-54 0-92 38t-38 92q0 54 38 92t92 38Zm0-130Z"/></svg></button></header>
 <div id="apk"></div><nav id="nav"></nav><main id="main"></main>
-<button class="fab" onclick="edit()" aria-label="Dodaj zapach">+</button>
+<button class="fab" id="fab" onclick="edit()" aria-label="Dodaj zapach">+</button>
 <dialog id="dlg"></dialog>
+<dialog id="shot" onclick="this.close()" aria-label="Podgląd aplikacji"></dialog>
 <script>
 try{const th=localStorage.getItem('perf_theme');if(th==='light'||th==='dark')document.documentElement.dataset.theme=th}catch(e){}
 const KEY='perf_v1';
@@ -98,14 +112,35 @@ function setTheme(n){document.documentElement.dataset.theme=n;try{localStorage.s
 function toggleTheme(){const r=document.documentElement,n=r.dataset.theme==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('perf_theme',n)}catch(e){}}
 function nav(){const t=[['rank','Ranking'],['log','Dziennik'],['duel','Pojedynki'],['stats','Statystyki'],...(SET.sug?[['sug','Sugestie']]:[])];
 $('nav').innerHTML=t.map(a=>`<button class="${view===a[0]?'on':''}" onclick="view='${a[0]}';render()">${a[1]}</button>`).join('')}
-const APP_VER='1.3',APP_DATE='22.12.2026';
-// Pasek z aplikacją na Androida. Zamknięcie zapamiętane dla danej wersji APK, nowa wersja pokaże go ponownie.
-const APK_VER='1.0',APK_DATE='21.12.2026',APK_URL='https://github.com/dev-jq/pachne/releases/latest';
-function apkBar(){const el=document.getElementById('apk');let off='';try{off=localStorage.getItem('pachne_apk_bar')||''}catch(e){}
-// Wejście z aplikacji (przycisk „Sprawdź wersję”) pokazuje pasek także po wcześniejszym zamknięciu.
-if(off===APK_VER&&location.hash!=='#android'){el.innerHTML='';return}
-el.innerHTML='<div class="apk" role="region" aria-label="Pachnę na Androida"><p>📱 <b>Pachnę na Androida</b> – wersja '+APK_VER+' z '+APK_DATE+'. <a href="'+APK_URL+'" target="_blank" rel="noopener">Pobierz APK</a><small>Telefon zapyta o zgodę na instalację spoza Sklepu Play. Dane przeniesiesz kopią: ⚙ Ustawienia → Kopia zapasowa, a potem wczytaj plik w aplikacji.</small></p><button onclick="hideApk()" aria-label="Zamknij">✕</button></div>'}
-function hideApk(){if(location.hash==='#android')history.replaceState(null,'',location.pathname+location.search);try{localStorage.setItem('pachne_apk_bar',APK_VER)}catch(e){}apkBar()}
+const APP_VER='1.3',APP_DATE='24.12.2026';
+// Karta aplikacji na Androida. Zamknięcie zapamiętane dla danej wersji APK, nowa wersja pokaże ją ponownie.
+const APK_VER='1.0.0',APK_DATE='24.12.2026',APK_SIZE='2,3\u00a0MB',APK_URL='https://github.com/dev-jq/pachne/releases/download/v1.0.0/Pachne-1.0.0.apk';
+const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const SHOTS=[['rekomendacje','Rekomendacje AI'],['zapach','Karta zapachu'],['start','Pierwsze kroki']];
+function apkOff(){try{return localStorage.getItem('pachne_apk_bar')===APK_VER}catch(e){return false}}
+function apkBar(){const el=$('apk');
+// Wejście z aplikacji („Sprawdź wersję” prowadzi do #android) pokazuje kartę także po wcześniejszym zamknięciu.
+const show=!apkOff()||location.hash==='#android';$('andBtn').hidden=show||IOS;fabView();
+if(!show){el.innerHTML='';return}
+const x='<button class="x" onclick="hideApk()" aria-label="Zamknij">✕</button>';
+if(IOS){el.innerHTML=`<section class="and" aria-label="Pachnę na iPhonie">${x}<h2>Pachnę na iPhonie</h2><p class="lead" style="margin:0">Działa tu, w przeglądarce. Żeby mieć je pod ręką, wybierz <b>Udostępnij → Do ekranu początkowego</b>. Osobna aplikacja jest na razie tylko na Androida.</p></section>`;return}
+// Kto ma już kolekcję na stronie, dostaje krótszą kartę, żeby nie spychała rankingu.
+const more=`<div class="shots" style="margin-top:16px">${SHOTS.map(a=>`<button onclick="openShot('${a[0]}','${a[1]}')" aria-label="Powiększ: ${a[1]}"><img src="img/${a[0]}.webp" alt="" width="540" height="1080">${a[1]}</button>`).join('')}</div>
+<ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,9l1.25,-2.75L23,5l-2.75,-1.25L19,1l-1.25,2.75L15,5l2.75,1.25L19,9zM11.5,9.5L9,4L6.5,9.5L1,12l5.5,2.5L9,20l2.5,-5.5L17,12L11.5,9.5zM19,15l-1.25,2.75L15,19l2.75,1.25L19,23l1.25,-2.75L23,19l-2.75,-1.25L19,15z"/></svg><span><b>Rekomendacje z pomocą AI.</b> Dopasowane do Twoich ocen, z dowolnym czatem AI.</span></li>
+<li><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M180-120q-26 0-43-17t-17-43v-600q0-26 17-43t43-17h202q7-35 34.5-57.5T480-920q36 0 63.5 22.5T578-840h202q26 0 43 17t17 43v600q0 26-17 43t-43 17H180Zm0-60h600v-600h-60v60q0 12.75-8.62 21.37Q702.75-690 690-690H270q-12.75 0-21.37-8.63Q240-707.25 240-720v-60h-60v600Zm328.5-611.5Q520-803 520-820t-11.5-28.5Q497-860 480-860t-28.5 11.5Q440-837 440-820t11.5 28.5Q463-780 480-780t28.5-11.5Z"/></svg><span><b>Cała lista naraz.</b> AI odczyta perfumy ze zdjęcia, PDF lub tekstu.</span></li>
+<li><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M180-80q-24 0-42-18t-18-42v-620q0-24 18-42t42-18h65v-28q0-13.6 9-22.8 9-9.2 23.02-9.2t23.5 9.2Q310-861.6 310-848v28h340v-28q0-13.6 9-22.8 9-9.2 23.02-9.2t23.5 9.2Q715-861.6 715-848v28h65q24 0 42 18t18 42v620q0 24-18 42t-42 18H180Zm0-60h600v-430H180v430Zm0-490h600v-130H180v130Zm0 0v-130 130Zm130 210q-12.75 0-21.37-8.68-8.63-8.67-8.63-21.5 0-12.82 8.63-21.32 8.62-8.5 21.37-8.5h340q12.75 0 21.38 8.68 8.62 8.67 8.62 21.5 0 12.82-8.62 21.32-8.63 8.5-21.38 8.5H310Zm0 180q-12.75 0-21.37-8.68-8.63-8.67-8.63-21.5 0-12.82 8.63-21.32 8.62-8.5 21.37-8.5h219q12.75 0 21.38 8.68 8.62 8.67 8.62 21.5 0 12.82-8.62 21.32-8.63 8.5-21.38 8.5H310Z"/></svg><span><b>Przypomnienie wieczorem,</b> jeśli chcesz: „Czym dziś pachniesz?”.</span></li>
+<li><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m378-332 363-363q9-9 21.5-9t21.5 9q9 9 9 21.5t-9 21.5L399-267q-9 9-21 9t-21-9L175-449q-9-9-8.5-21.5T176-492q9-9 21.5-9t21.5 9l159 160Z"/></svg><span><b>Działa bez internetu.</b> Twoja kolekcja zostaje w telefonie.</span></li></ul>`;
+el.innerHTML=`<section class="and" aria-label="Pachnę na Androida">${x}<h2>Pachnę na Androida</h2><p class="lead">Pełna wersja: szybsza, wygodniejsza i z funkcjami, których nie ma na stronie.</p>
+<a class="get" href="${APK_URL}"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M469-327q-5-2-10-7L308-485q-9-9.27-8.5-21.64.5-12.36 9.11-21.36 9.39-9 21.89-9t21.5 9l98 99v-341q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v341l99-99q8.8-9 20.9-8.5 12.1.5 21.49 9.5 8.61 9 8.61 21.5t-9 21.5L501-334q-5 5-10.13 7-5.14 2-11 2-5.87 0-10.87-2ZM220-160q-24 0-42-18t-18-42v-113q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v113h520v-113q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v113q0 24-18 42t-42 18H220Z"/></svg>Pobierz na Androida</a><p class="meta">Za darmo, bez konta • wersja ${APK_VER} z ${APK_DATE} • ${APK_SIZE}</p>
+${D.length?`<details><summary>Zobacz, jak wygląda i co potrafi</summary>${more}</details>`:more}
+<details><summary>Jak zainstalować i przenieść dane</summary><ol><li>Pobierz plik i otwórz go. Nic się nie pobiera? Otwórz tę stronę w Chrome.</li><li>Telefon zapyta o zgodę na instalację spoza Sklepu Play. Zezwól i wróć do instalacji. Potrzebny jest Android 8 lub nowszy.</li><li>Masz już zapachy na stronie? Wejdź w Ustawienia → Kopia zapasowa → Zapisz kopię do pliku, a w aplikacji wybierz „Importuj kopię”.</li></ol></details>
+<button class="stay" onclick="hideApk()">Zostaję w przeglądarce</button></section>`}
+// Nowa osoba ma „Dodaj pierwszy zapach” w treści, więc plus nie zasłania jej karty Androida.
+function fabView(){$('fab').hidden=!D.length&&(!apkOff()||location.hash==='#android')&&view==='rank'}
+function openShot(f,t){const d=$('shot');d.innerHTML=`<img src="img/${f}.webp" alt="Ekran aplikacji: ${t}. Dotknij, aby zamknąć.">`;d.showModal()}
+function dropHash(){if(location.hash==='#android')history.replaceState(null,'',location.pathname+location.search)}
+function hideApk(){dropHash();try{localStorage.setItem('pachne_apk_bar',APK_VER)}catch(e){}apkBar();scrollTo(0,0)}
+function showApk(){location.hash='android';scrollTo(0,0)}
 const HAD=['own','tested','again','decant','no'];
 function missing(x){const m=[],had=HAD.includes(x.status);
 if(!x.conc&&x.type!=='insp'&&x.type!=='clone')m.push('stężenie');
@@ -119,7 +154,7 @@ function keepScroll(fn){const y=window.scrollY;fn();render();window.scrollTo(0,y
 function togCard(id,ev){ev.stopPropagation();keepScroll(()=>{COL.has(id)?COL.delete(id):COL.add(id);saveCol()})}
 function bulkCol(c,ids){keepScroll(()=>{ids.forEach(id=>c?COL.add(id):COL.delete(id));saveCol()})}
 function card(x,i,tg){const r=x.rating,c=tg&&COL.has(x.id);return `<div class="card ${r>=9?'top':''} ${c?'col':''} ${tg?'tg':''}" onclick="edit('${x.id}')"><div class="pos">${i<0?'·':i+1}</div>
-<div class="mid"><div class="br">${esc(x.brand)}</div><div class="nm">${esc(x.name)} ${x.conc?`<span class="br">${esc(x.conc)}</span>`:''}${x.fav?' ✨':''}</div>
+<div class="mid"><div class="br">${esc(x.brand)}</div><div class="nm">${esc(x.name)} ${x.conc?`<span class="br">${esc(x.conc)}</span>`:''}${x.fav?' ⭐':''}</div>
 <div class="tags"><span class="t st-${x.status}">${ST[x.status]}</span>${x.type==='insp'||x.type==='clone'?`<span class="t s">${x.type==='clone'?'Klon':'Inspirowany'}${x.insp?' – '+esc(x.insp):''}</span>`:''}${x.source?`<span class="t s">${esc(x.source)}</span>`:''}${x.refill==='tak'?'<span class="t st-tested">Refill</span>':''}${(x.tags||[]).map(t=>`<span class="t">${esc(t)}</span>`).join('')}${duelBadge(x)}</div>${flt==='incomplete'&&missing(x).length?`<div class="miss">Brakuje: ${missing(x).join(', ')}</div>`:''}${x.note?`<div class="note">📝 ${esc(x.note)}</div>`:''}</div>
 <div class="sc num">${r===''||r==null?'–':r}<small>${r===''||r==null?'':'/10'}</small>${ppm(x)?`<div class="ppm">${fmt(ppm(x))} zł/ml</div>`:''}${x.comp>0?`<div class="cbadge">💌 Komplement${x.comp>1?' ×'+x.comp:''}</div>`:''}</div>${tg?`<button class="cv" aria-label="${c?'Rozwiń':'Zwiń'}" aria-expanded="${!c}" onclick="togCard('${x.id}',event)">${c?'▾':'▴'}</button>`:''}</div>`}
 var legOpen=false;
@@ -144,7 +179,7 @@ const act=q.trim()||flt!=='all'||tag||cflt;
 return `<p class="br" style="margin:2px 0 8px">${L.length} z ${D.length}${act?' • filtry aktywne':''}${L.length>1?(()=>{const ids=JSON.stringify(L.map(x=>x.id)),allC=L.every(x=>COL.has(x.id)),allE=L.every(x=>!COL.has(x.id));return ` • <button class="bulk ${allC?'on':''}" onclick='bulkCol(true,${ids})'>Widok kompaktowy</button> / <button class="bulk ${allE?'on':''}" onclick='bulkCol(false,${ids})'>Widok szczegółowy</button>`})():''}</p>`+(L.length?L.map((x,i)=>card(x,sortBy==='rating'?i:-1,true)).join(''):(q.trim()?`<div class="empty">Brak wyników dla „${esc(q.trim())}”. Zmień frazę lub wyczyść filtry.</div>`:`<div class="empty">${flt==='incomplete'?'Wszystkie zapachy mają komplet danych. 👍':'Brak zapachów w tym filtrze. Dodaj nowy przyciskiem +.'}</div>`))}
 function rank(){const all=[...new Set([...D.flatMap(x=>x.tags||[]),'Wiosna-Lato','Jesień-Zima'])].sort();
 const concs=CONC.filter(c=>D.some(x=>x.conc===c));
-const f=[['all','Wszystkie'],['fav','✨ Ulubione'],['comp','💌 Komplement'],['own','Posiadam'],['want','Chcę'],['tested','Testuję'],['watch','Mieć na uwadze'],['again','Chcę ponownie'],['decant','Odlewka może być'],['no','Nie chcę'],['trytest','W drogerii: do testów'],['trypass','W drogerii: odpada'],['incomplete','Niepełne dane'],['insp','Inspirowane i klony']];
+const f=[['all','Wszystkie'],['fav','⭐ Ulubione'],['comp','💌 Komplement'],['own','Posiadam'],['want','Chcę'],['tested','Testuję'],['watch','Mieć na uwadze'],['again','Chcę ponownie'],['decant','Odlewka może być'],['no','Nie chcę'],['trytest','W drogerii: do testów'],['trypass','W drogerii: odpada'],['incomplete','Niepełne dane'],['insp','Inspirowane i klony']];
 return `${D.length?`<button class="btn p" style="width:100%;margin:4px 0 6px" onclick="today('','')">🎲 Czym dziś pachnieć?</button>`:''}${D.length<2?'':`<div style="display:flex;gap:8px;margin:6px 0 8px"><input id="q" type="search" placeholder="Szukaj zapachu, marki, nuty…" aria-label="Szukaj" value="${esc(q)}" oninput="q=this.value;$('rlist').innerHTML=rankList()" style="flex:1;min-width:0"><select id="sortBy" aria-label="Sortowanie" onchange="sortBy=this.value;render()" style="width:auto;max-width:46%">${SORTS.map(a=>`<option value="${a[0]}" ${sortBy===a[0]?'selected':''}>${a[1]}</option>`).join('')}</select></div><div class="chips ${more.f?'':'cl'}" id="cf">${f.map(a=>`<span class="chip ${flt===a[0]?'on':''}" onclick="flt='${a[0]}';render()">${a[1]}</span>`).join('')}<span class="sep"></span>${concs.map(c=>`<span class="chip ${cflt===c?'on':''}" onclick="cflt=cflt==='${c}'?'':'${c}';render()">${c}</span>`).join('')}${concs.length?'<span class="sep"></span>':''}${all.map(t=>`<span class="chip ${tag===t?'on':''}" onclick="tag=tag==='${js(t)}'?'':'${js(t)}';render()">${esc(t)}</span>`).join('')}</div><div style="display:flex;justify-content:flex-end;align-items:center;gap:8px;margin:-2px 0 10px">${more.f?'<button class="more" style="margin:0" onclick="openLegend()" aria-label="Legenda okazji" title="Legenda okazji">ⓘ</button>':''}<button class="more" id="mf" style="display:none;margin:0" onclick="more.f=!more.f;render()">${more.f?'Zwiń ▴':'Rozwiń ▾'}</button></div>`}
 <div id="rlist">${rankList()}</div>${legendBox()}<p class="br" style="margin:14px 2px">🔒 Dane zapisują się tylko w tej przeglądarce, na tym urządzeniu – nic nie jest wysyłane na serwer. Rób kopię: ⚙ Ustawienia → Kopia zapasowa.</p><a href="https://buycoffee.to/dev-jq" target="_blank" rel="nofollow noopener noreferrer" style="display:flex;align-items:center;gap:10px;margin:0 0 14px;padding:11px 14px;background:var(--sf);border:1px solid var(--ln);border-radius:14px;text-decoration:none;color:var(--ac);font-weight:700;font-size:14px"><span style="font-size:20px">☕</span><span style="flex:1">Wesprzyj autora (dobrowolnie)<span style="display:block;font-weight:400;font-size:12px;color:var(--mut)">BLIK, karta, Google Pay • otworzy się buycoffee.to</span></span><span style="color:var(--mut)">›</span></a><p class="br" style="margin:-6px 2px 18px;font-size:11px">Pachnę v${APP_VER} • zmodyfikowano ${APP_DATE}</p>`}
 function bars(rows,fmtv){const m=Math.max(...rows.map(r=>r[1]),1);const st=rows.some(r=>String(r[0]).length>14);return rows.length?rows.map(r=>st?`<div class="bar2"><div><span>${esc(r[0])}</span><em>${fmtv?fmtv(r[1]):r[1]}</em></div><u><s style="width:${r[1]/m*100}%"></s></u></div>`:`<div class="bar"><i>${esc(r[0])}</i><u><s style="width:${r[1]/m*100}%"></s></u><em>${fmtv?fmtv(r[1]):r[1]}</em></div>`).join(''):'<div class="br">Brak danych – uzupełnij cenę i pojemność.</div>'}
@@ -156,7 +191,7 @@ const bk={};rated.forEach(x=>{const k=Math.floor(x.rating);bk[k]=(bk[k]||0)+1});
 return `<div class="grid"><div class="kpi"><b>${D.length}</b><span>zapachów w bazie</span></div><div class="kpi"><b>${own.length}</b><span>w kolekcji</span><span style="display:block;margin-top:2px">${pl(own.length-small.length,['flakon','flakony','flakonów'])} • ${pl(small.length,['odlewka','odlewki','odlewek'])}</span></div>
 <div class="kpi"><b>${fmt(tot)} zł</b><span>wydane łącznie</span></div><div class="kpi"><b>${avgp?fmt(avgp):'–'}</b><span>śr. zł za ml</span></div>
 <div class="kpi"><b>${fmt(avg)}</b><span>średnia ocena</span></div><div class="kpi"><b>${D.filter(x=>x.status==='wantbuy'||x.status==='wanttest').length}</b><span>na liście życzeń</span></div>
-<div class="kpi"><b>${D.reduce((s,x)=>s+(+x.comp||0),0)}</b><span>💌 komplementy łącznie • zapachy: ${D.filter(x=>x.comp>0).length}</span></div><div class="kpi"><b>${D.filter(x=>x.fav).length}</b><span>✨ ulubione</span></div></div>
+<div class="kpi"><b>${D.reduce((s,x)=>s+(+x.comp||0),0)}</b><span>💌 komplementy łącznie • zapachy: ${D.filter(x=>x.comp>0).length}</span></div><div class="kpi"><b>${D.filter(x=>x.fav).length}</b><span>⭐ ulubione</span></div></div>
 <h2>Rozkład ocen</h2><div class="box">${bars(Object.entries(bk).sort((a,b)=>b[0]-a[0]).map(a=>[+a[0]>=10?'10':a[0]+'–'+(+a[0]+.5)+'+',a[1]]))}</div>
 ${projBlock()}
 ${durBlock()}
@@ -334,7 +369,7 @@ return form+`<h2>Do rozegrania</h2>${todo||'<div class="box br">Brak par o podob
 function edit(id){const x=D.find(a=>a.id===id)||{id:'u'+Date.now(),brand:'',name:'',conc:'',rating:'',status:'tested',fav:0,tags:[],source:'',ml:'',price:'',blotter:'',skin:'',dur:'',proj:'',_new:1};
 const v=k=>esc(x[k]??'');
 $('dlg').innerHTML=`<h2 style="margin-top:0">${x._new?'Nowy zapach':'Edytuj zapach'}</h2>
-<label style="display:flex;gap:8px;align-items:center;margin:0 0 6px;font-size:15px;color:var(--ink)"><input id="f_fav" type="checkbox" style="width:auto" ${x.fav?'checked':''}> ✨ Ulubiony</label>
+<label style="display:flex;gap:8px;align-items:center;margin:0 0 6px;font-size:15px;color:var(--ink)"><input id="f_fav" type="checkbox" style="width:auto" ${x.fav?'checked':''}> ⭐ Ulubiony</label>
 <div class="r2"><div><label>Marka</label><input id="f_brand" value="${v('brand')}"></div><div><label>Nazwa</label><input id="f_name" value="${v('name')}"></div></div>
 <div class="r2"><div><label>Stężenie</label><select id="f_conc"><option value="">–</option>${[...new Set([...CONC,x.conc].filter(Boolean))].map(c=>`<option ${x.conc===c?'selected':''}>${esc(c)}</option>`).join('')}</select></div><div><label>Ocena (1–10, np. 8.5)</label><input id="f_rating" type="number" min="1" max="10" step="0.5" value="${v('rating')}"></div></div>
 <div class="r2"><div><label>Typ</label><select id="f_type" onchange="syncInsp()"><option value="orig">Oryginał</option><option value="insp" ${x.type==='insp'?'selected':''}>Inspirowany</option><option value="clone" ${x.type==='clone'?'selected':''}>Klon</option></select></div><div><label>Inspirowany czym</label><input id="f_insp" value="${v('insp')}" ${x.type==='insp'||x.type==='clone'?'':'disabled'} placeholder="np. Sauvage"></div></div>
@@ -422,7 +457,7 @@ ${pend?`<div class="sg"><b>Przywrócić z pliku?</b><p>Plik zawiera ${pend.perfu
 <details ${fbTxt?'open':''}><summary class="br" style="cursor:pointer">Opcje zaawansowane</summary><div class="foot"><button class="btn" onclick="showTxt()">Pokaż kopię jako tekst</button><button class="btn" onclick="pasteImport()">Wczytaj wklejony tekst</button><button class="btn d" onclick="askReset()">Usuń wszystkie dane</button></div><textarea id="exp" rows="6" placeholder="Wklej tu kopię JSON" style="margin-top:8px">${esc(fbTxt)}</textarea></details></div>`}
 function fitChips(){[['f',more.f]].forEach(([k,o])=>{const el=$('c'+k),b=$('m'+k);if(!el||!b)return;b.style.display=(o||el.scrollHeight>el.clientHeight+2)?'block':'none'})}
 function render(){if(view==='sug'&&!SET.sug)view='rank';nav();$('main').innerHTML=(view==='rank'?rank():view==='log'?wearLog():view==='duel'?duelsView():view==='stats'?stats():view==='set'?settingsView():(SET.sug?sug():rank()))+(view==='set'?backupBox():'');
-fitChips();
+fitChips();fabView();
 }
 render();apkBar();addEventListener('hashchange',apkBar);
 </script></body></html>
