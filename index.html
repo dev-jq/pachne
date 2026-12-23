@@ -116,7 +116,7 @@ const APP_VER='1.3',APP_DATE='24.12.2026';
 // Karta aplikacji na Androida. Zamknięcie zapamiętane dla danej wersji APK, nowa wersja pokaże ją ponownie.
 const APK_VER='1.0.0',APK_DATE='24.12.2026',APK_SIZE='2,3\u00a0MB',APK_URL='https://github.com/dev-jq/pachne/releases/download/v1.0.0/Pachne-1.0.0.apk';
 const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
-const SHOTS=[['start','Pierwsze kroki'],['ranking','Ranking'],['rekomendacje','Rekomendacje AI'],['ciemny','Ciemny motyw'],['statystyki','Statystyki'],['dziennik','Dziennik'],['pojedynki','Pojedynki'],['zapach','Karta zapachu'],['lista-ai','Lista z pomocą AI']];
+const SHOTS=[['start','Pierwsze kroki'],['ranking','Ranking'],['rekomendacje','Rekomendacje AI'],['ciemny','Ciemny motyw'],['losowanie','Czym dziś pachnieć?'],['statystyki','Statystyki'],['dziennik','Dziennik'],['pojedynki','Pojedynki'],['zapach','Karta zapachu'],['lista-ai','Lista z pomocą AI']];
 function apkOff(){try{return localStorage.getItem('pachne_apk_bar')===APK_VER}catch(e){return false}}
 function apkBar(){const el=$('apk');
 // Wejście z aplikacji („Sprawdź wersję” prowadzi do #android) pokazuje kartę także po wcześniejszym zamknięciu.
@@ -316,7 +316,8 @@ function saveDuels(){try{localStorage.setItem('perf_duels',JSON.stringify(window
 const dsid=v=>String(v==null?'':v).replace(/[^\w-]/g,'').slice(0,40);
 function cleanDuels(v){return Array.isArray(v)?v.filter(d=>d&&typeof d==='object'&&/^\d{4}-\d{2}-\d{2}$/.test(String(d.date))).map((d,i)=>({id:dsid(d.id)||'d'+Date.now()+'_'+i,a:dsid(d.a),b:dsid(d.b),w:dsid(d.w),date:String(d.date),note:String(d.note==null?'':d.note).slice(0,500)})).filter(d=>d.a&&d.b&&d.a!==d.b):null}
 function cleanSet(v){return v&&typeof v==='object'?{sug:!!v.sug}:null}
-function openSettings(){view='set';render();window.scrollTo(0,0)}
+// Karta Androida zajmuje cały ekran telefonu, a Ustawienia są pod nią, więc przewijamy do nich.
+function openSettings(){view='set';render();if($('apk').innerHTML)$('nav').scrollIntoView({behavior:'smooth',block:'start'});else window.scrollTo(0,0)}
 function settingsView(){const lt=document.documentElement.dataset.theme==='light';return `<button class="btn" style="margin:6px 0 4px" onclick="view='rank';render()">← Wróć</button><h2 style="margin-top:12px">Ustawienia</h2><div class="box"><label style="margin-top:0">Motyw kolorystyczny</label><select id="s_theme" onchange="setTheme(this.value)"><option value="dark" ${lt?'':'selected'}>Ciemny (domyślnie)</option><option value="light" ${lt?'selected':''}>Jasny</option></select><label>Zakładka „Sugestie”</label><select id="s_sug" onchange="SET.sug=this.value==='1';saveSet();render()"><option value="0" ${SET.sug?'':'selected'}>Nie (domyślnie)</option><option value="1" ${SET.sug?'selected':''}>Tak</option></select><p class="br" style="margin:8px 0 0">Podpowiedzi zapachów dopasowane do Twoich ocen. Domyślnie ukryte.</p></div>`}
 function duelStats(){const m={};(window.DUELS||[]).forEach(d=>{if(!D.some(x=>x.id===d.a)||!D.some(x=>x.id===d.b))return;m[d.a]=m[d.a]||{w:0,d:0,l:0};m[d.b]=m[d.b]||{w:0,d:0,l:0};if(!d.w){m[d.a].d++;m[d.b].d++}else if(d.w===d.a){m[d.a].w++;m[d.b].l++}else{m[d.b].w++;m[d.a].l++}});return m}
 function duelBadge(x){const s=(window._DS||{})[x.id];return s&&(s.w+s.l+s.d)?`<span class="t st-duel" title="Pojedynki: wygrane–przegrane">⚔ ${s.w}–${s.l}</span>`:''}
