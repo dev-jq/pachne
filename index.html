@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="pl" data-theme="dark"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pachnę – kolekcja perfum</title>
-<meta name="description" content="Pachnę – prywatna kolekcja perfum: ranking, oceny, koszt za ml, dziennik noszenia i podpowiedzi zapachów. Aplikacja na Androida i wersja w przeglądarce. Dane zostają u Ciebie.">
+<title>Pachnę: aplikacja do kolekcji perfum, ranking i dziennik zapachów</title>
+<link rel="canonical" href="https://pachne.netlify.app/">
+<meta name="description" content="Darmowa aplikacja do kolekcji perfum: ranking i oceny, dziennik noszenia, statystyki, koszt za ml i rekomendacje z pomocą AI. Na Androida i w przeglądarce, bez konta.">
 <meta name="theme-color" content="#0d2033">
 <meta property="og:title" content="Pachnę – kolekcja perfum">
 <meta property="og:description" content="Ranking perfum, dziennik noszenia, statystyki i rekomendacje z pomocą AI. Aplikacja na Androida i wersja w przeglądarce. Za darmo, bez konta.">
@@ -96,9 +97,14 @@ input:disabled,select:disabled{opacity:.45;cursor:not-allowed}
 .and details{margin-top:12px;border-top:1px solid #263c4d;font-size:14px;color:#c3d0db}.and summary{padding:12px 0;min-height:44px;cursor:pointer;font-weight:600;color:#47d0cb}.and ol{margin:0;padding-left:20px;display:grid;gap:8px}.and .stay{display:block;width:100%;min-height:44px;border:0;background:none;color:#a6b7c7;font-size:14px;text-decoration:underline;cursor:pointer}
 .and :focus-visible{outline:2px solid #d4aa56;outline-offset:2px}
 #shot{width:fit-content;max-width:94vw;padding:0;background:none;overflow:visible}#shot img{display:block;max-width:94vw;max-height:88vh;border-radius:18px}
-</style></head><body>
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Pachnę", "description": "Aplikacja do kolekcji perfum: ranking i oceny, dziennik noszenia, pojedynki, statystyki i rekomendacje z pomocą AI.", "url": "https://pachne.netlify.app/", "image": "https://pachne.netlify.app/img/og.jpg", "operatingSystem": "Android 8.0+", "applicationCategory": "LifestyleApplication", "inLanguage": "pl", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}}</script>
+</head><body>
 <header><img src="favicon.svg" alt="" width="46" height="46"><div><h1>Pachnę</h1><p>Kolekcja zapachów</p></div><button class="btn" id="andBtn" onclick="showApk()" hidden>Android</button><button class="btn" onclick="openSettings()" aria-label="Ustawienia"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M421-80q-14 0-25-9t-13-23l-15-94q-19-7-40-19t-37-25l-86 40q-14 6-28 1.5T155-226L97-330q-8-13-4.5-27t15.5-23l80-59q-2-9-2.5-20.5T185-480q0-9 .5-20.5T188-521l-80-59q-12-9-15.5-23t4.5-27l58-104q8-13 22-17.5t28 1.5l86 40q16-13 37-25t40-18l15-95q2-14 13-23t25-9h118q14 0 25 9t13 23l15 94q19 7 40.5 18.5T669-710l86-40q14-6 27.5-1.5T804-734l59 104q8 13 4.5 27.5T852-580l-80 57q2 10 2.5 21.5t.5 21.5q0 10-.5 21t-2.5 21l80 58q12 8 15.5 22.5T863-330l-58 104q-8 13-22 17.5t-28-1.5l-86-40q-16 13-36.5 25.5T592-206l-15 94q-2 14-13 23t-25 9H421Zm15-60h88l14-112q33-8 62.5-25t53.5-41l106 46 40-72-94-69q4-17 6.5-33.5T715-480q0-17-2-33.5t-7-33.5l94-69-40-72-106 46q-23-26-52-43.5T538-708l-14-112h-88l-14 112q-34 7-63.5 24T306-642l-106-46-40 72 94 69q-4 17-6.5 33.5T245-480q0 17 2.5 33.5T254-413l-94 69 40 72 106-46q24 24 53.5 41t62.5 25l14 112Zm44-210q54 0 92-38t38-92q0-54-38-92t-92-38q-54 0-92 38t-38 92q0 54 38 92t92 38Zm0-130Z"/></svg></button></header>
-<div id="apk"></div><nav id="nav"></nav><main id="main"></main>
+<div id="apk"><!-- Opis dla wyszukiwarek i na wypadek braku skryptów. apkBar() od razu zastępuje go kartą. -->
+<section class="and"><h2>Pachnę: Twoja kolekcja perfum</h2>
+<p class="lead">Darmowa aplikacja po polsku dla osób, które lubią perfumy. Bez konta, na Androida i w przeglądarce.</p>
+<ul><li><span><b>Ranking i oceny zapachów,</b> statusy, tagi, okazje i koszt za ml.</span></li><li><span><b>Dziennik noszenia,</b> komplementy, pojedynki zapachów i statystyki kolekcji.</span></li><li><span><b>„Czym dziś pachnieć?”</b> Losowanie zapachu na okazję i porę roku.</span></li><li><span><b>Rekomendacje z pomocą AI</b> i dodawanie całej listy perfum naraz (aplikacja na Androida).</span></li></ul>
+<a class="get" href="https://github.com/dev-jq/pachne/releases/latest">Pobierz na Androida</a></section></div><nav id="nav"></nav><main id="main"></main>
 <button class="fab" id="fab" onclick="edit()" aria-label="Dodaj zapach">+</button>
 <dialog id="dlg"></dialog>
 <dialog id="shot" onclick="this.close()" aria-label="Podgląd aplikacji"></dialog>
