@@ -1,0 +1,46 @@
+# Codzienny licznik pobrań APK. Repo jest publiczne, więc minuty Actions są bezpłatne (nie dotyczy pachne-android).
+# Wynik: gałąź `stats` (stats/README.md i stats/downloads.csv). Commity tam mają [skip netlify], więc strona się nie wdraża.
+name: Download stats
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tools/download_stats.py, .github/workflows/download-stats.yml]
+permissions:
+  contents: write
+concurrency: download-stats
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: src
+      - name: Gałąź stats
+        env:
+          URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: |
+          if git ls-remote --exit-code "$URL" refs/heads/stats >/dev/null; then
+            git clone -q --branch stats --depth 1 "$URL" out
+          else
+            # Tylko kod 2 znaczy „brak gałęzi”. Przy błędzie sieci przerywamy, żeby nie zacząć historii od nowa.
+            code=0; git ls-remote --exit-code "$URL" refs/heads/stats >/dev/null || code=$?
+            [ "$code" -eq 2 ] || exit 1
+            git init -q -b stats out && git -C out remote add origin "$URL"
+          fi
+      - name: Odczyt
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 src/tools/download_stats.py out/stats
+      - name: Zapis
+        run: |
+          cd out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats
+          git diff --cached --quiet && exit 0
+          git commit -qm "chore: Download stats $(date -u +%F) [skip ci] [skip netlify]"
+          git push -q origin stats
