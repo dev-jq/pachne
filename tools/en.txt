@@ -1,0 +1,337 @@
+## Head
+<html lang="pl" => <html lang="en"
+<title>Pachnę: Twoja kolekcja perfum, własny ranking i dziennik zapachów</title> => <title>Pachnę: your fragrance collection, personal ranking and wear journal</title>
+<link rel="canonical" href="https://pachne.netlify.app/"> => <link rel="canonical" href="https://pachne.netlify.app/en/">
+Darmowa aplikacja do kolekcji perfum: własny ranking i własne oceny, dziennik noszenia, statystyki, koszt za ml i rekomendacje z pomocą AI. Na Androida i w przeglądarce, bez konta. => Free fragrance collection app: your own ranking and ratings, wear journal, stats, cost per ml and AI-assisted recommendations. For Android and in your browser, no account.
+Pachnę – kolekcja perfum => Pachnę: your fragrance collection
+Własny ranking perfum, dziennik noszenia, statystyki i rekomendacje z pomocą AI. Aplikacja na Androida i wersja w przeglądarce. Za darmo, bez konta. => Your own fragrance ranking, wear journal, stats and AI-assisted recommendations. Android app and web version. Free, no account.
+content="pl_PL" => content="en_US"
+property="og:url" content="https://pachne.netlify.app/" => property="og:url" content="https://pachne.netlify.app/en/"
+https://pachne.netlify.app/img/og.jpg => https://pachne.netlify.app/img/en/og.jpg
+Pachnę: kolekcja zapachów na Androida i w przeglądarce => Pachnę: a fragrance collection app for Android and the browser
+href="favicon.svg" => href="../favicon.svg"
+src="favicon.svg" => src="../favicon.svg"
+href="img/icon-180.png" => href="../img/icon-180.png"
+src="img/${ => src="../img/en/${
+Aplikacja do kolekcji perfum: własny ranking i własne oceny, dziennik noszenia, pojedynki, statystyki i rekomendacje z pomocą AI. => A fragrance collection app: your own ranking and ratings, wear journal, duels, stats and AI-assisted recommendations.
+"url": "https://pachne.netlify.app/" => "url": "https://pachne.netlify.app/en/"
+"inLanguage": "pl" => "inLanguage": "en"
+"priceCurrency": "PLN" => "priceCurrency": "USD"
+toLocaleString('pl-PL' => toLocaleString('en-US'
+## Header and static card
+<p>Kolekcja zapachów</p> => <p>Fragrance collection</p>
+href="/en/" hreflang="en" lang="en" aria-label="English version">EN</a> => href="/" hreflang="pl" lang="pl" aria-label="Wersja polska">PL</a>
+aria-label="Ustawienia" => aria-label="Settings"
+<h2>Pachnę: Twoja kolekcja perfum</h2> => <h2>Pachnę: your fragrance collection</h2>
+Darmowa aplikacja po polsku dla osób, które lubią perfumy. Bez konta, na Androida i w przeglądarce. => A free app for people who love fragrances. No account, on Android and in your browser.
+<b>Własny ranking i własne oceny,</b> a nie opinie z internetu. Do tego statusy, tagi, okazje i koszt za ml. => <b>Your own ranking and ratings,</b> not opinions from the internet. Plus statuses, tags, occasions and cost per ml.
+<b>Dziennik noszenia,</b> komplementy, pojedynki zapachów i statystyki Twojej kolekcji. => <b>Wear journal,</b> compliments, fragrance duels and stats for your collection.
+<b>„Czym dziś pachnieć?”</b> Losowanie zapachu na okazję i porę roku. => <b>“What to wear today?”</b> A random pick for the occasion and season.
+<b>Rekomendacje z pomocą AI</b> i dodawanie całej listy perfum naraz (aplikacja na Androida). => <b>AI-assisted recommendations</b> and adding a whole list at once (Android app).
+<b>Notatki z testów w drogerii:</b> który zapach jest na którym blotterze (aplikacja na Androida). => <b>In-store testing notes:</b> which scent is on which blotter (Android app).
+>Pobierz na Androida</a></section> => >Download for Android</a></section>
+aria-label="Dodaj zapach" => aria-label="Add fragrance"
+aria-label="Podgląd aplikacji" => aria-label="App preview"
+## Statuses
+own:'Posiadam' => own:'Own it'
+wantbuy:'Chcę kupić' => wantbuy:'Want to buy'
+wanttest:'Chcę testować' => wanttest:'Want to try'
+watch:'Mieć na uwadze' => watch:'On my radar'
+tested:'Testuję' => tested:'Testing'
+again:'Po testach: chcę ponownie' => again:'Tested: want it again'
+decant:'Po testach: odlewka może być' => decant:'Tested: a decant is enough'
+no:'Miałem i nie chcę' => no:'Had it, don\'t want it'
+trypass:'W drogerii: nie podoba się' => trypass:'In store: didn\'t like it'
+trytest:'W drogerii: podoba się' => trytest:'In store: liked it'
+## Navigation
+['log','Dziennik'] => ['log','Journal']
+['duel','Pojedynki'] => ['duel','Duels']
+['stats','Statystyki'] => ['stats','Stats']
+['sug','Sugestie'] => ['sug','Suggestions']
+## Android card
+APK_DATE='1.01.2027' => APK_DATE='Jan 1, 2027'
+APP_DATE='2.01.2027' => APP_DATE='Jan 2, 2027'
+APK_SIZE='2,3\u00a0MB' => APK_SIZE='2.3\u00a0MB'
+['start','Pierwsze kroki'] => ['start','First steps']
+['rekomendacje','Rekomendacje AI'] => ['rekomendacje','AI recommendations']
+['ciemny','Ciemny motyw'] => ['ciemny','Dark theme']
+['losowanie','Losowanie'] => ['losowanie','Random pick']
+['statystyki','Statystyki'] => ['statystyki','Stats']
+['dziennik','Dziennik'] => ['dziennik','Journal']
+['pojedynki','Pojedynki'] => ['pojedynki','Duels']
+['zapach','Karta zapachu'] => ['zapach','Fragrance card']
+['lista-ai','Lista z pomocą AI'] => ['lista-ai','Add a list with AI']
+aria-label="Zamknij" => aria-label="Close"
+Pachnę na iPhonie => Pachnę on iPhone
+Działa tu, w przeglądarce. => It works right here, in your browser.
+Żeby zachować swoją kolekcję, otwórz tę stronę w Safari: dotknij ⋯ u góry i wybierz otwarcie w przeglądarce. Potem => To keep your collection, open this page in Safari: tap ⋯ at the top and choose to open it in the browser. Then
+Żeby mieć je pod ręką, => To keep it handy,
+wybierz <b>Udostępnij → Do ekranu początkowego</b>. Osobna aplikacja jest na razie tylko na Androida. => choose <b>Share → Add to Home Screen</b>. For now, the separate app is Android only.
+aria-label="Powiększ: => aria-label="Enlarge:
+<b>Własny ranking i oceny zapachów,</b> a nie opinie z internetu. Do tego statystyki i dziennik noszenia. => <b>Your own ranking and ratings,</b> not opinions from the internet. Plus stats and a wear journal.
+<b>Rekomendacje z pomocą AI.</b> Dopasowane do Twoich ocen, z dowolnym czatem AI. => <b>AI-assisted recommendations.</b> Based on your ratings, with any AI chat you like.
+<b>Cała lista naraz.</b> AI odczyta perfumy ze zdjęcia, PDF lub tekstu. => <b>A whole list at once.</b> AI reads your fragrances from a photo, PDF or text.
+<b>Notatki z testów w drogerii.</b> Zapisz, który zapach jest na którym blotterze. Następnego dnia Pachnę przypomni. => <b>In-store testing notes.</b> Note which scent is on which blotter. Pachnę can remind you the next day.
+<b>Przypomnienie wieczorem,</b> jeśli chcesz: „Czym dziś pachniesz?”. => <b>An evening reminder,</b> if you want one: “What are you wearing today?”.
+<b>Działa bez internetu.</b> Twoja kolekcja zostaje w telefonie. Internet jest potrzebny do rozmowy z czatem AI. => <b>Works offline.</b> Your collection stays on your phone. You only need internet for the AI chat.
+Pachnę na Androida => Pachnę for Android
+Pełna wersja: szybsza, wygodniejsza i z funkcjami, których nie ma na stronie. => The full version: faster, easier and with features the website does not have.
+Pobierzesz w 2 krokach => Download in 2 steps
+Przeglądarka w tej aplikacji blokuje pliki, dlatego: => The browser inside this app blocks files, so:
+<span>Dotknij <i> => <span>Tap <i>
+'••• lub ⋮' => '••• or ⋮'
+</i> w prawym górnym rogu => </i> in the top right corner
+Wybierz <b>„Otwórz w przeglądarce”</b> i tam pobierz Pachnę => Choose <b>“Open in browser”</b> and download Pachnę there
+Albo skopiuj link i wklej go w Chrome => Or copy the link and paste it in Chrome
+</svg>Pobierz na Androida</a> => </svg>Download for Android</a>
+Za darmo, bez konta • wersja ${APK_VER} z ${APK_DATE} => Free, no account • version ${APK_VER}, ${APK_DATE}
+<b>Nic się nie pobiera?</b> Dotknij menu w prawym górnym rogu i wybierz „Otwórz w przeglądarce” albo skopiuj link i wklej go w Chrome. => <b>Nothing downloading?</b> Tap the menu in the top right corner and choose “Open in browser”, or copy the link and paste it in Chrome.
+Skopiuj link</button> => Copy link</button>
+<b>Telefon zapyta o zgodę na instalację spoza Sklepu Play.</b> To normalne, zezwól. Aplikacja nie ma dostępu do internetu, więc sama niczego nie wysyła. => <b>Your phone will ask to allow an install from outside the Play Store.</b> That is normal for apps downloaded from a website. The app has no internet access, so it cannot send anything by itself.
+Zobacz, jak wygląda i co potrafi => See how it looks and what it can do
+Jak zainstalować i przenieść dane => How to install and move your data
+Pobierz plik i otwórz go. Nic się nie pobiera? Otwórz tę stronę w Chrome. => Download the file and open it. Nothing downloading? Open this page in Chrome.
+Telefon zapyta o zgodę na instalację spoza Sklepu Play. Zezwól i wróć do instalacji. Potrzebny jest Android 8 lub nowszy. => Your phone will ask to allow an install from outside the Play Store. Allow it and go back to the installation. You need Android 8 or newer.
+Masz już zapachy na stronie? Wejdź w Ustawienia → Kopia zapasowa → Zapisz kopię do pliku, a w aplikacji wybierz „Importuj kopię”. => Already have fragrances on this page? Go to Settings → Backup → Save backup to file, then choose “Import backup” in the app.
+Zostaję w przeglądarce => Stay in the browser
+'Skopiowano ✓' => 'Copied ✓'
+Ekran aplikacji: ${t}. Dotknij, aby zamknąć. => App screen: ${t}. Tap to close.
+## Ranking
+m.push('stężenie') => m.push('concentration')
+m.push('okazje') => m.push('occasions')
+m.push('źródło') => m.push('source')
+m.push('ocena') => m.push('rating')
+'Klon':'Inspirowany'}${x.insp?' – '+ => 'Clone':'Inspired'}${x.insp?': '+
+Brakuje: ${ => Missing: ${
+💌 Komplement${x.comp>1?' ×' => 💌 Compliment${x.comp>1?'s ×'
+'Rozwiń':'Zwiń' => 'Expand':'Collapse'
+ⓘ Legenda okazji => ⓘ Occasion guide
+['rating','Ocena ↓'] => ['rating','Rating ↓']
+['ppmd','Koszt/ml ↓'] => ['ppmd','Cost/ml ↓']
+['ppma','Koszt/ml ↑'] => ['ppma','Cost/ml ↑']
+['name','Nazwa A–Z'] => ['name','Name A–Z']
+['comp','Komplementy ↓'] => ['comp','Compliments ↓']
+'inspirowany':x.type==='clone'?'klon' => 'inspired':x.type==='clone'?'clone'
+Witaj w Pachnę 👋 => Welcome to Pachnę 👋
+Nie masz jeszcze zapachów na swojej liście. Dodaj jakiś :) => Your list is empty. Add your first fragrance :)
+Twoja prywatna kolekcja perfum: ranking z ocenami, statusy (posiadam, chcę kupić, testuję…), koszt za ml, dziennik noszenia, okazje i podpowiedzi zapachów dopasowane do Twoich ocen. => Your private fragrance collection: ranking with ratings, statuses (own it, want to buy, testing…), cost per ml, wear journal, occasions and suggestions based on your ratings.
++ Dodaj pierwszy zapach => + Add your first fragrance
+Masz kopię z wcześniejszej wersji? Wejdź w <b>⚙ Ustawienia → Kopia zapasowa → Wczytaj z pliku</b>. => Have a backup? Go to <b>⚙ Settings → Backup → Load from file</b>.
+${L.length} z ${D.length}${act?' • filtry aktywne' => ${L.length} of ${D.length}${act?' • filters on'
+Widok kompaktowy => Compact view
+Widok szczegółowy => Detailed view
+Brak wyników dla „${esc(q.trim())}”. Zmień frazę lub wyczyść filtry. => No results for “${esc(q.trim())}”. Change the search or clear the filters.
+Wszystkie zapachy mają komplet danych. 👍 => All fragrances have complete data. 👍
+Brak zapachów w tym filtrze. Dodaj nowy przyciskiem +. => No fragrances match this filter. Add one with the + button.
+['all','Wszystkie'] => ['all','All']
+['fav','⭐ Ulubione'] => ['fav','⭐ Favorites']
+['comp','💌 Komplement'] => ['comp','💌 Complimented']
+['own','Posiadam'] => ['own','Own it']
+['want','Chcę'] => ['want','Want']
+['tested','Testuję'] => ['tested','Testing']
+['watch','Mieć na uwadze'] => ['watch','On my radar']
+['again','Chcę ponownie'] => ['again','Want it again']
+['decant','Odlewka może być'] => ['decant','Decant is enough']
+['no','Nie chcę'] => ['no','Don\'t want']
+['trytest','W drogerii: podoba się'] => ['trytest','In store: liked it']
+['trypass','W drogerii: nie podoba się'] => ['trypass','In store: didn\'t like it']
+['incomplete','Niepełne dane'] => ['incomplete','Incomplete']
+['insp','Inspirowane i klony'] => ['insp','Inspired and clones']
+🎲 Czym dziś pachnieć?</button> => 🎲 What to wear today?</button>
+Szukaj zapachu, marki, nuty… => Search name, brand, note…
+aria-label="Szukaj" => aria-label="Search"
+aria-label="Sortowanie" => aria-label="Sort by"
+aria-label="Legenda okazji" title="Legenda okazji" => aria-label="Occasion guide" title="Occasion guide"
+'Zwiń ▴':'Rozwiń ▾' => 'Less ▴':'More ▾'
+🔒 Dane zapisują się tylko w tej przeglądarce, na tym urządzeniu – nic nie jest wysyłane na serwer. Rób kopię: ⚙ Ustawienia → Kopia zapasowa. => 🔒 Your data is saved only in this browser, on this device. Nothing is sent to a server. Make backups: ⚙ Settings → Backup.
+Wesprzyj autora (dobrowolnie) => Support the author (optional)
+BLIK, karta, Google Pay • otworzy się buycoffee.to => Card, Google Pay, BLIK • opens buycoffee.to
+• zmodyfikowano ${APP_DATE} => • updated ${APP_DATE}
+## Stats
+Brak danych – uzupełnij cenę i pojemność. => No data yet.
+['flakon','flakony','flakonów'] => ['bottle','bottles','bottles']
+['odlewka','odlewki','odlewek'] => ['decant','decants','decants']
+<span>zapachów w bazie</span> => <span>fragrances in total</span>
+<span>w kolekcji</span> => <span>in collection</span>
+<span>wydane łącznie</span> => <span>total spent</span>
+<span>średnio za ml</span> => <span>average per ml</span>
+<span>moja średnia ocena</span> => <span>my average rating</span>
+<span>na liście życzeń</span> => <span>on my wishlist</span>
+💌 komplementy łącznie • zapachy: => 💌 total compliments • fragrances:
+<span>⭐ ulubione</span> => <span>⭐ favorites</span>
+Rozkład moich ocen => My rating spread
+Koszt za mililitr => Cost per milliliter
+Odlewka kontra flakon => Decant vs full bottle
+Po przetestowaniu odlewki wpisz ocenę i źródło „Odlewka” – pojawi się tu rekomendacja. => After testing a decant, add a rating and set the source to “Decant” to see advice here.
+'Warto kupić pełny flakon' => 'Worth buying a full bottle'
+'Zostań przy odlewce lub szukaj okazji' => 'Stick with the decant or wait for a deal'
+'Nie kupuj pełnego flakonu' => 'Skip the full bottle'
+Odlewka ${mny(a)}/ml, flakon ${mny(b)}/ml – odlewka jest ${a>b?'droższa':'tańsza'} o ${Math.round(Math.abs(a-b)/b*100)}% na ml. => Decant ${mny(a)}/ml, bottle ${mny(b)}/ml. Per ml, the decant is ${Math.round(Math.abs(a-b)/b*100)}% ${a>b?'more expensive':'cheaper'}.
+Wpisz cenę i ml odlewki oraz cenę i ml pełnego flakonu, żeby zobaczyć różnicę. => Add the price and ml of both the decant and the full bottle to see the difference.
+<h2>Okazje</h2> => <h2>Occasions</h2>
+Oryginały vs inspirowane => Originals vs inspired
+'Inspirowane':x.type==='clone'?'Klony':'Oryginały' => 'Inspired':x.type==='clone'?'Clones':'Originals'
+<h2>Źródło posiadania</h2> => <h2>Where I got them</h2>
+Moja średnia ocena wg marki => My average rating by brand
+## Suggestions
+cyt:'cytrusowe',mor:'morskie',aro:'aromatyczne',kor:'korzenne',drz:'drzewne',amb:'ambrowe',wan:'waniliowe',sk:'skórzane',pud:'pudrowe',owo:'owocowe',tyt:'tytoniowe',min:'mineralne',kwi:'kwiatowe',oud:'oud' => cyt:'citrus',mor:'marine',aro:'aromatic',kor:'spicy',drz:'woody',amb:'amber',wan:'vanilla',sk:'leather',pud:'powdery',owo:'fruity',tyt:'tobacco',min:'mineral',kwi:'floral',oud:'oud'
+'Budżetowy','Średni','Premium' => 'Budget','Mid-range','Premium'
+'Pasuje: '+ => 'Good match: '+
+'Akordy: '+ => 'Accords: '+
+' • podobny do: '+ => ' • similar to: '+
+>Uwaga: '+ => >Watch out: '+
++ Do życzeń => + Wishlist
+Nie dla mnie => Not for me
+Twój profil smaku => Your taste profile
+Liczone z ${T.rated.length} ocenionych zapachów (średnia ${fmt(T.mean)}). Lubisz: => Based on ${T.rated.length} rated fragrances (average ${fmt(T.mean)}). You like:
+'brak wyraźnych preferencji' => 'no clear preferences yet'
+' Mniej Ci pasują: => ' Less your thing:
+Procent to dopasowanie akordów do Twoich ocen, nie gwarancja – zawsze testuj na blotterze i skórze. => The percentage shows how the accords match your ratings. It is not a guarantee, so always test on a blotter and on skin.
+Oceń przynajmniej 3 znane zapachy, a aplikacja policzy, jakie akordy lubisz, i podpowie nowe. => Rate at least 3 well-known fragrances and the app will work out which accords you like and suggest new ones.
+Nie masz w domu zapachu na: => You have nothing for:
+Wszystkie okazje => All occasions
+'Każdy budżet' => 'Any budget'
+[1,'Budżetowe'],[2,'Średnie'] => [1,'Budget'],[2,'Mid-range']
+Do przetestowania => Worth testing
+Brak propozycji dla tego filtra. Zmień okazję lub budżet. => No suggestions for this filter. Change the occasion or budget.
+Raczej nie dla Ciebie => Probably not for you
+Ukryte propozycje: => Hidden suggestions:
+onclick="restoreDis()">Przywróć => onclick="restoreDis()">Restore
+## Settings
+← Wróć => ← Back
+<h2 style="margin-top:12px">Ustawienia</h2> => <h2 style="margin-top:12px">Settings</h2>
+Motyw kolorystyczny => Theme
+Ciemny (domyślnie) => Dark (default)
+>Jasny</option> => >Light</option>
+Waluta (sam symbol, bez przeliczania) => Currency (symbol only, no conversion)
+Zakładka „Sugestie” => “Suggestions” tab
+>Nie (domyślnie)</option> => >Off (default)</option>
+>Tak</option></select><p => >On</option></select><p
+Podpowiedzi zapachów dopasowane do Twoich ocen. Domyślnie ukryte. => Fragrance suggestions based on your ratings. Hidden by default.
+## Duels
+Pojedynki: wygrane–przegrane => Duels: wins–losses
+'(usunięty zapach)' => '(deleted fragrance)'
+Wybierz dwa różne zapachy. => Choose two different fragrances.
+n+' '+(n===1?'zapach':(n%10>=2&&n%10<=4&&!(n%100>=12&&n%100<=14))?'zapachy':'zapachów') => n+(n===1?' scent':' scents')
+'Bliskoskórna','Delikatna','Umiarkowana','Wyraźna','Bardzo silna' => 'Skin scent','Soft','Moderate','Strong','Very strong'
+'Bardzo krótka','Krótka','Średnia','Długa','Bardzo długa' => 'Very short','Short','Medium','Long','Very long'
+Uzupełnij „'+field+' (1–5)” w edycji zapachu, a pojawi się tu wykres. => Fill in “'+field+' (1–5)” when editing a fragrance to see a chart here.
+Na wykresie ${L.length} z ${D.length} zapachów. => Showing ${L.length} of ${D.length} fragrances.
+'proj','Projekcja',PJL,'Projekcja' => 'proj','Projection',PJL,'Projection'
+Skala (1–5): 1 – czuć tylko z bliska, przy skórze; 5 – czuć z daleko i zostawia wyraźny ślad w pomieszczeniu. => Scale (1–5): 1 – only noticeable up close; 5 – noticeable from afar and fills a room.
+'dur','Trwałość',DRL,'Trwałość' => 'dur','Longevity',DRL,'Longevity'
+Skala (1–5): 1 – zapach szybko znika; 5 – trzyma się bardzo długo, także na ubraniach. => Scale (1–5): 1 – fades quickly; 5 – lasts very long, also on clothes.
+Mistrzowie pojedynków => Duel champions
+(o.s.d?' +'+o.s.d+' remis':'') => (o.s.d?' +'+o.s.d+' draw'+(o.s.d>1?'s':''):'')
+Procent wygranych w rozegranych pojedynkach (remis nie jest wygraną). Przy małej liczbie pojedynków wynik jest orientacyjny. => Share of duels won (a draw is not a win). With only a few duels, treat it as a rough guide.
+Zapisz pierwsze pojedynki w zakładce Pojedynki. => Record your first duels in the Duels tab.
+Ocena kontra pojedynki => Ratings vs duels
+Zgodne z oceną: <b>${ok} z ${tot}</b> pojedynków (wygrał zapach z wyższą oceną). => In line with ratings: <b>${ok} of ${tot}</b> duels (the higher-rated fragrance won).
+</span> pokonał ${ => </span> beat ${
+To pojedynki wbrew ocenom. Sprawdź, czy ocena zwycięzcy nie jest za niska albo przegranego za wysoka. => These results go against your ratings. Maybe the winner is rated too low, or the loser too high.
+Wszystkie pojedynki zgodne z ocenami, nie ma nic do poprawienia. => All duels match your ratings. Nothing to fix.
+Brak pojedynków zapachów o różnych ocenach. => No duels yet between fragrances with different ratings.
+– wybierz zapach – => – choose a fragrance –
+Pojedynek wymaga co najmniej dwóch zapachów ze statusem Posiadam lub Testuję. => A duel needs at least two fragrances with the status “Own it” or “Testing”.
+>Zapach A</label> => >Fragrance A</label>
+>Zapach B</label> => >Fragrance B</label>
+Notatka (opcjonalnie) => Note (optional)
+np. B mocniej i dłużej wyczuwalny => e.g. B is stronger and lasts longer
+<label>Data</label> => <label>Date</label>
+>A wygrywa< => >A wins<
+>Remis</button> => >Draw</button>
+>B wygrywa< => >B wins<
+' • taka sama ocena' => ' • same rating'
+>Rozegraj</button> => >Duel</button>
+<h2>Do rozegrania</h2> => <h2>Suggested duels</h2>
+Brak par o podobnej ocenie (różnica do 0,5), które jeszcze nie miały pojedynku. => No pairs with similar ratings (within 0.5) left to duel.
+<h2>Bilans</h2> => <h2>Record</h2>
+' • '+o.s.d+' remis' => ' • '+o.s.d+' draw'+(o.s.d>1?'s':'')
+Brak rozegranych pojedynków. => No duels yet.
+<h2>Historia</h2> => <h2>History</h2>
+:'Remis'} => :'Draw'}
+aria-label="Usuń pojedynek" => aria-label="Delete duel"
+<div class="empty">Jeszcze nic nie zapisane.</div> => <div class="empty">Nothing here yet.</div>
+## Form
+'Nowy zapach':'Edytuj zapach' => 'New fragrance':'Edit fragrance'
+⭐ Ulubiony => ⭐ Favorite
+<label>Marka</label> => <label>Brand</label>
+<label>Nazwa</label> => <label>Name</label>
+<label>Stężenie</label> => <label>Concentration</label>
+Moja ocena (1–10, np. 8.5) => My rating (1–10, e.g. 8.5)
+<label>Typ</label> => <label>Type</label>
+>Oryginał</option> => >Original</option>
+>Inspirowany</option> => >Inspired</option>
+>Klon</option> => >Clone</option>
+Inspirowany czym => Inspired by
+placeholder="np. Sauvage" => placeholder="e.g. Sauvage"
+<label>Źródło posiadania</label> => <label>Where I got it</label>
+Flakon refill (do napełniania) => Refillable bottle
+>tak</option> => >yes</option>
+>nie</option> => >no</option>
+Moja pojemność (ml) => My size (ml)
+<label>Koszt (${CUR})</label> => <label>Cost (${CUR})</label>
+Cały flakon – pojemność (ml) => Full bottle: size (ml)
+Cały flakon – cena (${CUR}) => Full bottle: price (${CUR})
+<label>Trwałość (1–5)</label> => <label>Longevity (1–5)</label>
+<label>Projekcja (1–5)</label> => <label>Projection (1–5)</label>
+placeholder="np. 3.5" => placeholder="e.g. 3.5"
+Okazje i pory roku => Occasions and seasons
+własne, po przecinku => your own, separated by commas
+<label>Notatka</label> => <label>Note</label>
+np. skąd mam, opinie, co zapamiętać => e.g. where I got it, impressions, things to remember
+Na blotterze (papierku) – jak pachnie na początku i po wyschnięciu => On a blotter: how it opens and dries down
+np. start: cytrus, bergamotka • po 2 h: drzewo, ambra • po 24 h: słodka baza => e.g. opening: citrus, bergamot • after 2 h: woods, amber • after 24 h: sweet base
+Na skórze – jak się zachowuje na Tobie => On skin: how it behaves on you
+np. mocny przez 2 h, po 5 h blisko skóry, czuć mnie głównie z bliska, komplementy => e.g. strong for 2 h, close to the skin after 5 h, compliments
+💌 Otrzymane komplementy => 💌 Compliments received
+aria-label="Mniej komplementów" => aria-label="Fewer compliments"
+aria-label="Więcej komplementów" => aria-label="More compliments"
+>Zapisz</button> => >Save</button>
+>Anuluj</button> => >Cancel</button>
+>Usuń</button> => >Delete</button>
+## Random pick
+Czym dziś pachnieć?</h2> => What to wear today?</h2>
+<div class="cap">Projekcja</div> => <div class="cap">Projection</div>
+<div class="cap">Okazja</div> => <div class="cap">Occasion</div>
+' • pasuje do: '+ => ' • good for: '+
+' • moja ocena '+ => ' • my rating '+
+' • projekcja '+ => ' • projection '+
+Do wyboru jest tylko jeden zapach. Zmień status innych na „Posiadam” lub „Testuję”, żeby losowanie miało z czego wybierać. => There is only one fragrance to pick from. Set others to “Own it” or “Testing” to get more choice.
+Żaden zapach nie ma projekcji '+R[0]+'–'+R[1]+'. Uzupełnij pole Projekcja w zapachach lub zmień filtr. => No fragrance has projection '+R[0]+'–'+R[1]+'. Fill in Projection or change the filter.
+Dodaj zapachy ze statusem Posiadam lub Testuję. => Add fragrances with the status “Own it” or “Testing”.
+>Losuj ponownie< => >Pick again<
+>Zamknij</button> => >Close</button>
+## Journal
+Czym dziś pachniałeś?</label> => What did you wear today?</label>
+brak – dodaj zapach ze statusem Posiadam lub Testuję => none – add a fragrance with the status “Own it” or “Testing”
+>Zapisz noszenie< => >Add to journal<
+Najczęściej noszone => Most worn
+<summary>Historia ( => <summary>History (
+aria-label="Usuń wpis" => aria-label="Delete entry"
+Jeszcze nic nie zapisane. Dodaj powyżej, czym dziś pachniałeś. => Nothing here yet. Add what you wore today above.
+## Deleting
+Usunąć zapach? => Delete this fragrance?
+Zapach zniknie z rankingu i statystyk. Wpisy w dzienniku zostaną, ale bez nazwy. => It will disappear from your ranking and stats. Journal entries will stay, but without the name.
+Usunąć wszystkie dane? => Delete all data?
+Wszystkie zapachy, dziennik noszenia i ukryte sugestie zostaną usunięte z tej przeglądarki. Zrób najpierw kopię do pliku, jeśli chcesz mieć możliwość powrotu. => All fragrances, duels, your wear journal and hidden suggestions will be deleted from this browser. Save a backup to a file first if you may want them back.
+Usuń wszystko => Delete everything
+## Backup
+Kopia zapisana – sprawdź folder Pobrane. => Backup saved. Check your Downloads folder.
+Nie udało się zapisać pliku. Skopiuj kopię jako tekst z pola poniżej i zachowaj ją w notatce. => Could not save the file. Copy the backup text from the field below and keep it in a note.
+To nie wygląda na plik kopii zapasowej. => This does not look like a backup file.
+Niepoprawny tekst kopii. => This backup text is not valid.
+Dane przywrócone. => Data restored.
+<h2>Kopia zapasowa</h2> => <h2>Backup</h2>
+W kopii: ${D.length} zapachów i ${wn} wpisów dziennika (oceny, ceny, notatki, statusy). Dane są tylko w tej przeglądarce – czyszczenie danych witryny, tryb prywatny lub inne urządzenie oznaczają start od zera, więc rób kopie. Ostatnia kopia: <b>${last?esc(last):'jeszcze nie robiono'}</b> => In the backup: fragrances: ${D.length}, journal entries: ${wn} (ratings, prices, notes, statuses). Your data lives only in this browser. Clearing site data, private mode or another device means starting from zero, so make backups. Last backup: <b>${last?esc(last):'none yet'}</b>
+Zapisz kopię do pliku => Save backup to file
+>Wczytaj z pliku< => >Load from file<
+Przywrócić z pliku? => Restore from file?
+Plik zawiera ${pend.perfumes.length} zapachów${pend.wear?' i '+pend.wear.length+' wpisów dziennika':''}${pend.at?' (kopia z '+ => The file has fragrances: ${pend.perfumes.length}${pend.wear?', journal entries: '+pend.wear.length:''}${pend.at?' (backup from '+
+. Obecne dane zostaną zastąpione. => . Your current data will be replaced.
+onclick="applyImport()">Przywróć => onclick="applyImport()">Restore
+Opcje zaawansowane => Advanced options
+Pokaż kopię jako tekst => Show backup as text
+Wczytaj wklejony tekst => Load pasted text
+Usuń wszystkie dane</button> => Delete all data</button>
+Wklej tu kopię JSON => Paste the backup text here
