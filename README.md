@@ -8,7 +8,7 @@
 
 [**Pobierz na Androida**](https://github.com/dev-jq/pachne/releases/latest) · [Otwórz w przeglądarce](https://pachne.netlify.app/) · [Lista zmian](https://github.com/dev-jq/pachne/releases)
 
-Za darmo · po polsku · bez konta · Android 8 lub nowszy
+Za darmo · po polsku i angielsku · bez konta · Android 8 lub nowszy
 
 </div>
 
@@ -62,10 +62,10 @@ Kolekcja zostaje na Twoim urządzeniu. Nie ma konta ani serwera, a aplikacja na 
 
 ## O tym repozytorium
 
-Jest tu wersja na przeglądarkę (jeden plik `index.html`, bez budowania) i wydania aplikacji na Androida. Kod aplikacji na Androida jest w prywatnym repozytorium.
+Jest tu wersja na przeglądarkę (`index.html`, a angielską `en/index.html` tworzy z niej `tools/build_en.py`) i wydania aplikacji na Androida. Kod aplikacji na Androida jest w prywatnym repozytorium.
 
 Błąd albo pomysł? [Napisz zgłoszenie](https://github.com/dev-jq/pachne/issues).
 
 ---
 
-**In English:** Pachnę is a free, Polish-language fragrance collection tracker: your own ranking and ratings, wear journal, shop blotter notes and cost per ml. No account, and your data stays on your device. Get the Android app from [Releases](https://github.com/dev-jq/pachne/releases/latest) or use the [web version](https://pachne.netlify.app/).
+**In English:** Pachnę is a free fragrance collection app: your own ranking and ratings, wear journal, in-store blotter notes and cost per ml. No account, and your data stays on your device. Get the Android app from [Releases](https://github.com/dev-jq/pachne/releases/latest) or use the [web version in English](https://pachne.netlify.app/en/).

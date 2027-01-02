@@ -15,7 +15,6 @@ href="img/icon-180.png" => href="../img/icon-180.png"
 src="img/${ => src="../img/en/${
 Aplikacja do kolekcji perfum: własny ranking i własne oceny, dziennik noszenia, pojedynki, statystyki i rekomendacje z pomocą AI. => A fragrance collection app: your own ranking and ratings, wear journal, duels, stats and AI-assisted recommendations.
 "url": "https://pachne.netlify.app/" => "url": "https://pachne.netlify.app/en/"
-"inLanguage": "pl" => "inLanguage": "en"
 "priceCurrency": "PLN" => "priceCurrency": "USD"
 toLocaleString('pl-PL' => toLocaleString('en-US'
 ## Header and static card
@@ -23,7 +22,7 @@ toLocaleString('pl-PL' => toLocaleString('en-US'
 href="/en/" hreflang="en" lang="en" aria-label="English version">EN</a> => href="/" hreflang="pl" lang="pl" aria-label="Wersja polska">PL</a>
 aria-label="Ustawienia" => aria-label="Settings"
 <h2>Pachnę: Twoja kolekcja perfum</h2> => <h2>Pachnę: your fragrance collection</h2>
-Darmowa aplikacja po polsku dla osób, które lubią perfumy. Bez konta, na Androida i w przeglądarce. => A free app for people who love fragrances. No account, on Android and in your browser.
+Darmowa aplikacja po polsku i angielsku dla osób, które lubią perfumy. Bez konta, na Androida i w przeglądarce. => A free app for people who love fragrances. No account, on Android and in your browser.
 <b>Własny ranking i własne oceny,</b> a nie opinie z internetu. Do tego statusy, tagi, okazje i koszt za ml. => <b>Your own ranking and ratings,</b> not opinions from the internet. Plus statuses, tags, occasions and cost per ml.
 <b>Dziennik noszenia,</b> komplementy, pojedynki zapachów i statystyki Twojej kolekcji. => <b>Wear journal,</b> compliments, fragrance duels and stats for your collection.
 <b>„Czym dziś pachnieć?”</b> Losowanie zapachu na okazję i porę roku. => <b>“What to wear today?”</b> A random pick for the occasion and season.
@@ -54,6 +53,7 @@ APP_DATE='2.01.2027' => APP_DATE='Jan 2, 2027'
 APK_SIZE='2,3\u00a0MB' => APK_SIZE='2.3\u00a0MB'
 ['start','Pierwsze kroki'] => ['start','First steps']
 ['rekomendacje','Rekomendacje AI'] => ['rekomendacje','AI recommendations']
+['notatki','Notatki z drogerii'] => ['notatki','In-store notes']
 ['ciemny','Ciemny motyw'] => ['ciemny','Dark theme']
 ['losowanie','Losowanie'] => ['losowanie','Random pick']
 ['statystyki','Statystyki'] => ['statystyki','Stats']
