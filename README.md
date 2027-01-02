@@ -68,4 +68,4 @@ Błąd albo pomysł? [Napisz zgłoszenie](https://github.com/dev-jq/pachne/issue
 
 ---
 
-**In English:** Pachnę is a free fragrance collection app: your own ranking and ratings, wear journal, in-store blotter notes and cost per ml. No account, and your data stays on your device. Get the Android app from [Releases](https://github.com/dev-jq/pachne/releases/latest) or use the [web version in English](https://pachne.netlify.app/en/).
+**In English:** Pachne is a free fragrance collection app: your own ranking and ratings, wear journal, in-store blotter notes and cost per ml. No account, and your data stays on your device. Get the Android app from [Releases](https://github.com/dev-jq/pachne/releases/latest) or use the [web version in English](https://pachne.netlify.app/en/).

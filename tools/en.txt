@@ -1,14 +1,14 @@
 ## Head
 <html lang="pl" => <html lang="en"
-<title>Pachnę: Twoja kolekcja perfum, własny ranking i dziennik zapachów</title> => <title>Pachnę: your fragrance collection, personal ranking and wear journal</title>
+<title>Pachnę: Twoja kolekcja perfum, własny ranking i dziennik zapachów</title> => <title>Pachne: your fragrance collection, personal ranking and wear journal</title>
 <link rel="canonical" href="https://pachne.netlify.app/"> => <link rel="canonical" href="https://pachne.netlify.app/en/">
 Darmowa aplikacja do kolekcji perfum: własny ranking i własne oceny, dziennik noszenia, statystyki, koszt za ml i rekomendacje z pomocą AI. Na Androida i w przeglądarce, bez konta. => Free fragrance collection app: your own ranking and ratings, wear journal, stats, cost per ml and AI-assisted recommendations. For Android and in your browser, no account.
-Pachnę – kolekcja perfum => Pachnę: your fragrance collection
+Pachnę – kolekcja perfum => Pachne: your fragrance collection
 Własny ranking perfum, dziennik noszenia, statystyki i rekomendacje z pomocą AI. Aplikacja na Androida i wersja w przeglądarce. Za darmo, bez konta. => Your own fragrance ranking, wear journal, stats and AI-assisted recommendations. Android app and web version. Free, no account.
 content="pl_PL" => content="en_US"
 property="og:url" content="https://pachne.netlify.app/" => property="og:url" content="https://pachne.netlify.app/en/"
 https://pachne.netlify.app/img/og.jpg => https://pachne.netlify.app/img/en/og.jpg
-Pachnę: kolekcja zapachów na Androida i w przeglądarce => Pachnę: a fragrance collection app for Android and the browser
+Pachnę: kolekcja zapachów na Androida i w przeglądarce => Pachne: a fragrance collection app for Android and the browser
 href="favicon.svg" => href="../favicon.svg"
 src="favicon.svg" => src="../favicon.svg"
 href="img/icon-180.png" => href="../img/icon-180.png"
@@ -18,10 +18,10 @@ Aplikacja do kolekcji perfum: własny ranking i własne oceny, dziennik noszenia
 "priceCurrency": "PLN" => "priceCurrency": "USD"
 toLocaleString('pl-PL' => toLocaleString('en-US'
 ## Header and static card
-<p>Kolekcja zapachów</p> => <p>Fragrance collection</p>
-href="/en/" hreflang="en" lang="en" aria-label="English version">EN</a> => href="/" hreflang="pl" lang="pl" aria-label="Wersja polska">PL</a>
+<p>Moja kolekcja zapachów</p> => <p>My fragrance collection</p>
+<details class="lang"><summary class="btn" aria-label="Język strony: polski">PL<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg></summary><div><span lang="pl" aria-current="true">Polski<b aria-hidden="true">✓</b></span><a href="/en/" hreflang="en" lang="en">English</a></div></details> => <details class="lang"><summary class="btn" aria-label="Page language: English">EN<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg></summary><div><span lang="en" aria-current="true">English<b aria-hidden="true">✓</b></span><a href="/" hreflang="pl" lang="pl">Polski</a></div></details>
 aria-label="Ustawienia" => aria-label="Settings"
-<h2>Pachnę: Twoja kolekcja perfum</h2> => <h2>Pachnę: your fragrance collection</h2>
+<h2>Pachnę: Twoja kolekcja perfum</h2> => <h2>Pachne: your fragrance collection</h2>
 Darmowa aplikacja po polsku i angielsku dla osób, które lubią perfumy. Bez konta, na Androida i w przeglądarce. => A free app for people who love fragrances. No account, on Android and in your browser.
 <b>Własny ranking i własne oceny,</b> a nie opinie z internetu. Do tego statusy, tagi, okazje i koszt za ml. => <b>Your own ranking and ratings,</b> not opinions from the internet. Plus statuses, tags, occasions and cost per ml.
 <b>Dziennik noszenia,</b> komplementy, pojedynki zapachów i statystyki Twojej kolekcji. => <b>Wear journal,</b> compliments, fragrance duels and stats for your collection.
@@ -62,7 +62,7 @@ APK_SIZE='2,3\u00a0MB' => APK_SIZE='2.3\u00a0MB'
 ['zapach','Karta zapachu'] => ['zapach','Fragrance card']
 ['lista-ai','Lista z pomocą AI'] => ['lista-ai','Add a list with AI']
 aria-label="Zamknij" => aria-label="Close"
-Pachnę na iPhonie => Pachnę on iPhone
+Pachnę na iPhonie => Pachne on iPhone
 Działa tu, w przeglądarce. => It works right here, in your browser.
 Żeby zachować swoją kolekcję, otwórz tę stronę w Safari: dotknij ⋯ u góry i wybierz otwarcie w przeglądarce. Potem => To keep your collection, open this page in Safari: tap ⋯ at the top and choose to open it in the browser. Then
 Żeby mieć je pod ręką, => To keep it handy,
@@ -71,17 +71,17 @@ aria-label="Powiększ: => aria-label="Enlarge:
 <b>Własny ranking i oceny zapachów,</b> a nie opinie z internetu. Do tego statystyki i dziennik noszenia. => <b>Your own ranking and ratings,</b> not opinions from the internet. Plus stats and a wear journal.
 <b>Rekomendacje z pomocą AI.</b> Dopasowane do Twoich ocen, z dowolnym czatem AI. => <b>AI-assisted recommendations.</b> Based on your ratings, with any AI chat you like.
 <b>Cała lista naraz.</b> AI odczyta perfumy ze zdjęcia, PDF lub tekstu. => <b>A whole list at once.</b> AI reads your fragrances from a photo, PDF or text.
-<b>Notatki z testów w drogerii.</b> Zapisz, który zapach jest na którym blotterze. Następnego dnia Pachnę przypomni. => <b>In-store testing notes.</b> Note which scent is on which blotter. Pachnę can remind you the next day.
+<b>Notatki z testów w drogerii.</b> Zapisz, który zapach jest na którym blotterze. Następnego dnia Pachnę przypomni. => <b>In-store testing notes.</b> Note which scent is on which blotter. Pachne can remind you the next day.
 <b>Przypomnienie wieczorem,</b> jeśli chcesz: „Czym dziś pachniesz?”. => <b>An evening reminder,</b> if you want one: “What are you wearing today?”.
 <b>Działa bez internetu.</b> Twoja kolekcja zostaje w telefonie. Internet jest potrzebny do rozmowy z czatem AI. => <b>Works offline.</b> Your collection stays on your phone. You only need internet for the AI chat.
-Pachnę na Androida => Pachnę for Android
+Pachnę na Androida => Pachne for Android
 Pełna wersja: szybsza, wygodniejsza i z funkcjami, których nie ma na stronie. => The full version: faster, easier and with features the website does not have.
 Pobierzesz w 2 krokach => Download in 2 steps
 Przeglądarka w tej aplikacji blokuje pliki, dlatego: => The browser inside this app blocks files, so:
 <span>Dotknij <i> => <span>Tap <i>
 '••• lub ⋮' => '••• or ⋮'
 </i> w prawym górnym rogu => </i> in the top right corner
-Wybierz <b>„Otwórz w przeglądarce”</b> i tam pobierz Pachnę => Choose <b>“Open in browser”</b> and download Pachnę there
+Wybierz <b>„Otwórz w przeglądarce”</b> i tam pobierz Pachnę => Choose <b>“Open in browser”</b> and download Pachne there
 Albo skopiuj link i wklej go w Chrome => Or copy the link and paste it in Chrome
 </svg>Pobierz na Androida</a> => </svg>Download for Android</a>
 Za darmo, bez konta • wersja ${APK_VER} z ${APK_DATE} => Free, no account • version ${APK_VER}, ${APK_DATE}
@@ -112,7 +112,7 @@ Brakuje: ${ => Missing: ${
 ['name','Nazwa A–Z'] => ['name','Name A–Z']
 ['comp','Komplementy ↓'] => ['comp','Compliments ↓']
 'inspirowany':x.type==='clone'?'klon' => 'inspired':x.type==='clone'?'clone'
-Witaj w Pachnę 👋 => Welcome to Pachnę 👋
+Witaj w Pachnę 👋 => Welcome to Pachne 👋
 Nie masz jeszcze zapachów na swojej liście. Dodaj jakiś :) => Your list is empty. Add your first fragrance :)
 Twoja prywatna kolekcja perfum: ranking z ocenami, statusy (posiadam, chcę kupić, testuję…), koszt za ml, dziennik noszenia, okazje i podpowiedzi zapachów dopasowane do Twoich ocen. => Your private fragrance collection: ranking with ratings, statuses (own it, want to buy, testing…), cost per ml, wear journal, occasions and suggestions based on your ratings.
 + Dodaj pierwszy zapach => + Add your first fragrance
